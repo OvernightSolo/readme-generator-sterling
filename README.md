@@ -30,7 +30,7 @@ Run `npm init` and `npm i inquirer` in an integrated terminal.
 
 ## Usage
 
-Run `node index.js` in the terminal, and answer the question prompts.
+Run `node index.js` in the terminal, and answer the question prompts. Once all input is complete, a README file will be generated in your code editor. From there, you can copy and paste it into the README file of your project.
 
 ## Contributing
 
